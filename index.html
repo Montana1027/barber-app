@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barber</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/style.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#00e5ff">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+</head>
+
+<body>
+
+<main class="home">
+  <h2 class="section-title">BARBER</h2>
+  <p style="color:#ccc;margin-bottom:30px;">Agenda tu cita fácilmente</p>
+  <a href="reservar.html">
+    <button class="main-button">Agendar cita</button>
+  </a>
+</main>
+
+<nav>
+  <a class="nav-item active" href="index.html"><span>🏠</span><span>Inicio</span></a>
+  <a class="nav-item" href="citas.html"><span>📅</span><span>Citas</span></a>
+  <a class="nav-item" href="galeria.html"><span>✂️</span><span>Galería</span></a>
+  <a class="nav-item" href="perfil.html"><span>👤</span><span>Contacto</span></a>
+</nav>
+  
+  <script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
+
+</body>
+</html>

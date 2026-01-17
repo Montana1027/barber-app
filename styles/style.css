@@ -1,0 +1,241 @@
+:root{
+  --black:#0b0b0b;
+  --gray:#151515;
+  --aqua:#00e5e5;
+  --text:#fff;
+  --muted:#aaa;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:var(--black);
+  color:var(--text);
+  min-height:100vh;
+}
+
+main{
+  padding:20px;
+  padding-bottom:90px;
+}
+
+.section-title{
+  font-size:22px;
+  margin-bottom:20px;
+  color:var(--aqua);
+}
+
+.card{
+  background:var(--gray);
+  padding:16px;
+  border-radius:14px;
+  margin-bottom:16px;
+}
+
+.card label{
+  font-size:14px;
+  color:var(--muted);
+  display:block;
+  margin-bottom:8px;
+}
+
+.card input,.card select{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:var(--black);
+  color:white;
+}
+
+.hours{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:10px;
+}
+
+.hours button{
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:var(--black);
+  color:white;
+}
+
+.hours button.active{
+  background:var(--aqua);
+  color:var(--black);
+  font-weight:600;
+}
+
+.hours button.disabled{
+  background:#222;
+  color:#555;
+}
+
+.main-button{
+  width:100%;
+  padding:16px;
+  background:var(--aqua);
+  color:var(--black);
+  border:none;
+  border-radius:14px;
+  font-size:16px;
+  font-weight:600;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  bottom:0;
+  left:0;
+  width:100%;
+  height:70px;
+  background:var(--gray);
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+  border-top:1px solid #222;
+}
+
+.nav-item{
+  color:var(--muted);
+  font-size:12px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-decoration:none;
+}
+
+.nav-item.active{color:var(--aqua);}
+.nav-item span:first-child{font-size:18px;}
+
+/* ===== INICIO CENTRADO ===== */
+.home{
+  min-height: calc(100vh - 70px); /* resta el menú inferior */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.home .home-subtitle{
+  color: #ccc;
+  margin: 10px 0 30px;
+  font-size: 16px;
+  max-width: 260px;
+}
+/* ===== SERVICIOS ===== */
+.services{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.service-item{
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--black);
+  border: 1px solid #222;
+  text-align: center;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.service-item.active{
+  background: var(--aqua);
+  color: var(--black);
+  font-weight: 600;
+  border-color: var(--aqua);
+}
+.citas .card strong{
+  color: var(--aqua);
+  font-size: 16px;
+}
+/* ===== CONFIRMACIÓN DE CITA ===== */
+.success-overlay{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.85);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.success-box{
+  background: var(--gray);
+  padding: 30px 40px;
+  border-radius: 18px;
+  text-align: center;
+  animation: pop 0.3s ease;
+}
+
+.success-icon{
+  font-size: 40px;
+  color: #00ff88;
+  margin-bottom: 10px;
+}
+
+.success-box h3{
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Animación */
+@keyframes pop{
+  from{ transform: scale(0.8); opacity: 0; }
+  to{ transform: scale(1); opacity: 1; }
+}
+.success-overlay.fade-out{
+  animation: fadeOut 0.5s ease forwards;
+}
+
+@keyframes fadeOut{
+  from{
+    opacity: 1;
+  }
+  to{
+    opacity: 0;
+  }
+}
+/* Animación suave al cargar pantalla */
+body{
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn{
+  from{ opacity: 0; }
+  to{ opacity: 1; }
+}
+/* ===== BLOQUEO DE PASOS ===== */
+.disabled-step{
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.main-button:disabled{
+  opacity: 0.5;
+}
+/* Ajuste para que el menú se vea igual en todas las pantallas */
+main{
+  padding-bottom: 90px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Tamaño fijo para los íconos del menú */
+.nav-item span:first-child{
+  font-size: 20px;
+  line-height: 1;
+}

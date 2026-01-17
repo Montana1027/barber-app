@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#00e5ff">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+</head>
+
+<body>
+
+<main>
+  <h2 class="section-title">Perfil</h2>
+
+  <div class="card">
+    <p><strong>Barbería:</strong> Barber</p>
+    <p><strong>Horario:</strong> 10:00 am – 8:00 pm</p>
+    <p><strong>Teléfono:</strong> 000 000 0000</p>
+  </div>
+
+  <div class="card">
+    <p style="opacity:.6;">
+      En esta sección se pone la informacion de contacto
+    </p>
+  </div>
+</main>
+
+<nav>
+  <a class="nav-item" href="index.html">
+    <span>🏠</span><span>Inicio</span>
+  </a>
+  <a class="nav-item" href="citas.html">
+    <span>📅</span><span>Citas</span>
+  </a>
+  <a class="nav-item" href="galeria.html">
+    <span>✂️</span><span>Galería</span>
+  </a>
+  <a class="nav-item active" href="perfil.html">
+    <span>👤</span><span>Contacto</span>
+  </a>
+</nav>
+  
+  <script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
+
+</body>
+</html>
